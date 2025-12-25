@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Братская берлога</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="confetti-container"></div>
+    
+    <div class="container">
+        <header class="header">
+            <h1><span class="party-emoji"></span> Дорогой Айдер <span class="party-emoji"></span></h1>
+            <p class="subtitle">Пусть между нами даже километры, но я всегда рядом.</p>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="big-photo-container">
+                    <div class="big-circle-frame" id="photoFrame">
+                        <div class="photo-wrapper">
+                            <img src="photo2.jpg" 
+                                 alt="Мы с братом" 
+                                 class="big-circle-photo active"
+                                 id="photo1">
+                            <img src="photo6.jpg" 
+                                 alt="Наше воспоминание" 
+                                 class="big-circle-photo"
+                                 id="photo2">
+                        </div>
+                        <div class="photo-frame-decoration"></div>
+                        <div class="photo-hint">
+                            <i class="fas fa-sync-alt"></i>
+                            <span>Нажми на фото</span>
+                        </div>
+                    </div>
+                    
+                    <div class="photo-titles">
+                        <h3 class="photo-title active" data-photo="photo1">Братья по духу</h3>
+                        <h3 class="photo-title" data-photo="photo2">Неразлучные</h3>
+                    </div>
+                </div>
+            </section>
+
+            <section class="motivation">
+                <div class="motivation-card">
+                    <div class="motivation-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <blockquote class="motivation-quote">
+                        <p>"Чтобы стать царём зверей, мало вести себя по-царски — надо быть царём. Нельзя сомневаться, сомнения порождают хаос и ведут тебя к гибели."</p>
+                    </blockquote>
+                </div>
+            </section>
+            <section class="interactive-gallery">
+                <div class="gallery-intro">
+                    <i class="fas fa-images"></i>
+                    <h3>Фото-лента</h3>
+                </div>
+                
+                <!-- Основной слайдер -->
+                <div class="slider-container">
+                    <div class="slider-track" id="sliderTrack">
+                        <!-- Слайд 1 -->
+                        <div class="slide active" data-index="0">
+                            <div class="slide-image">
+                                <img src="photo3.jpg" alt="Наше первое приключение">
+                            </div>
+                            <div class="slide-info">
+                                <h4>Начало пути</h4>
+                                <p>Когда он появился, все начали жить в страхе.</p>
+                                <div class="slide-date">25 декабря 2006г.</div>
+                            </div>
+                        </div>
+                        
+                        <!-- Слайд 2 -->
+                        <div class="slide" data-index="1">
+                            <div class="slide-image">
+                                <img src="photo1.jpg" alt="Тот самый смех">
+                            </div>
+                            <div class="slide-info">
+                                <h4>Джентельмен</h4>
+                                <p>Женщины боятся с ним знакомится, потому что думают, что не потянут.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Слайд 3 -->
+                        <div class="slide" data-index="2">
+                            <div class="slide-image">
+                                <img src="photo4.jpg" alt="Серьёзные разговоры">
+                            </div>
+                            <div class="slide-info">
+                                <h4>Весельчак</h4>
+                                <p>Душа компании, с ним скучно не бывает.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Слайд 4 -->
+                        <div class="slide" data-index="3">
+                            <div class="slide-image">
+                                <img src="photo7.jpg" alt="Наши планы">
+                            </div>
+                            <div class="slide-info">
+                                <h4>Gay Юлий Алимжанов Цезарь</h4>
+                                <p></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Навигационные кнопки -->
+                    <div class="slider-controls">
+                        <button class="slider-btn prev-btn" id="prevBtn">
+                            <i class="fas fa-chevron-left"></i>
+                            <span>Назад</span>
+                        </button>
+                        
+                        <div class="slider-dots" id="sliderDots">
+                            <button class="dot active" data-index="0"></button>
+                            <button class="dot" data-index="1"></button>
+                            <button class="dot" data-index="2"></button>
+                            <button class="dot" data-index="3"></button>
+                        </div>
+                        
+                        <button class="slider-btn next-btn" id="nextBtn">
+                            <span>Вперёд</span>
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+<section class="fortnite-memory">
+    <div class="memory-badge">
+        <i class="fas fa-gamepad"></i>
+        <h3>Наш первый дуэт</h3>
+    </div>
+    
+    <div class="fortnite-card">
+        <div class="fortnite-header">
+            <div class="season-badge">3 сезон 2 глава</div>
+            <h4>Тот самый вечер в Fortnite</h4>
+        </div>
+        
+        <div class="fortnite-content">
+            <div class="game-stats">
+                <div class="stat-item victory-pic-item">
+        <img src="pngegg.png" 
+             alt="Victory Royale" 
+             class="victory-pic">
+    </div>
+            </div>
+            
+            <div class="memory-text">
+                <p>С улыбкой на лице <span class="highlight">вспоминаю те моменты, когда мы</span> каждый вечер шли к победе.
+                Проходили различные карты <span class="joke-phrase">в творческом режиме</span>, и до поздна сидели в тильтах.</p>
+                <p>С этого <span class="emerald-text">все и начиналось</span>.</p>
+            </div>
+            
+           <div class="fortnite-items">
+    <div class="item-box">
+        <img src="Pump_Shotgun_-_Weapon_-_Fortnite.webp" 
+             alt="Помпа" 
+             class="fortnite-item-img"
+             title="Помповый дробовик - наш сейв">
+        <div class="item-name">Помпа</div>
+    </div>
+    
+    <div class="item-box">
+        <img src="everyone-in-brazil-calls-this-the-m4-and-i-just-found-out-v0-11j49imtjj9e1.webp" 
+             alt="SCAR" 
+             class="fortnite-item-img"
+             title="SCAR - наше основное оружие">
+        <div class="item-name">Мка</div>
+    </div>
+    
+    <div class="item-box">
+        <img src="Small_Shield_Potion_-_Item_-_Fortnite.webp" 
+             alt="Маленький щит" 
+             class="fortnite-item-img"
+             title="Маленький щит - наше спасение">
+        <div class="item-name">Миник</div>
+    </div>
+</div>
+        </div>
+    </div>
+</section>
+            </section>
+            <!-- ОДИН БОЛЬШОЙ БЛОК ДЛЯ ВОСПОМИНАНИЙ -->
+<section class="big-text-block">
+    <div class="memory-badge">
+        <h3>Наши воспоминания</h3>
+    </div>
+    
+    <div class="big-text-content">
+        <!-- Сюда пишите ВСЕ свои воспоминания одним большим текстом -->
+        <div class="memory-text-large">
+            <p>Вспоминаю все наши ночевки, когда мы шутули и без остановок смеялись до боли в животе.</p>
+            
+            <p>Наши теплые разговоры о жизни, которые длились часами. Говорили о первой любви, которая закончилась грустно, о страхе будущего, о выборе пути, о вопросах, на которые нет ответов. Ты рассказывал о своих неудачах, я — о своих сомнениях. Мы не всегда находили решения, но всегда находили поддержку.</p>
+            
+            <p>Даже сейчас, когда мы в дали друг от друга, мы можем быть рядом. Иногда достаточно было просто знать, что кто-то слушает. Что кто-то на другом конце провода с тобой в одном ритме.
+
+Эти ночи научили меня больше, чем любая школа: быть открытым, не бояться быть уязвимым, ценить тишину между словами. Спасибо, что был тем, и отсаешься тем, с кем можно было молчать вслух.</p>
+        </div>
+    </div>
+</section>
+<section class="big-text-block">
+    <div class="memory-badge">
+        <h3>Чтобы ты помнил. </h3>
+    </div>
+    
+    <div class="big-text-content">
+        <div class="memory-text-large">
+            <p>Дисциплина — это делать, когда не хочется. Подниматься, когда падаешь. Это твоя сила в дни слабости.
+
+Жизнь не спрашивает, готов ли ты. Она просто даёт испытания. Твоя задача — не сломаться.
+
+И знай главное: ты не один. У тебя есть я. Всегда.
+
+Закрой глаза в трудный момент и вспомни: где-то есть человек, который верит в тебя сильнее, чем ты сам. Который готов прийти на помощь.
+
+Не сдавайся. Я рядом. Даже в тишине.</p>
+        </div>
+    </div>
+</section>
+<section class="photo-only-block">
+    <div class="photo-wrapper">
+        <img src="brothers.jpg" alt="Наша память" class="final-photo">
+    </div>
+</section>
+        </main>
+
+        <footer class="footer">
+            <p class="signature">Твой друг, <span id="friendName">Марк</span></p>
+        </footer>
+    </div>
+
+    <audio id="confettiSound" preload="auto">
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-achievement-bell-600.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
